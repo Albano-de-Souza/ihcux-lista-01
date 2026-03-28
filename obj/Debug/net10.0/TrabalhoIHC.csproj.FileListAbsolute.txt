@@ -1,0 +1,14 @@
+C:\Users\alban\Desktop\TrabalhoIHC\obj\Debug\net10.0\TrabalhoIHC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alban\Desktop\TrabalhoIHC\obj\Debug\net10.0\TrabalhoIHC.AssemblyInfoInputs.cache
+C:\Users\alban\Desktop\TrabalhoIHC\obj\Debug\net10.0\TrabalhoIHC.AssemblyInfo.cs
+C:\Users\alban\Desktop\TrabalhoIHC\obj\Debug\net10.0\TrabalhoIHC.csproj.CoreCompileInputs.cache
+C:\Users\alban\Desktop\TrabalhoIHC\bin\Debug\net10.0\TrabalhoIHC.exe
+C:\Users\alban\Desktop\TrabalhoIHC\bin\Debug\net10.0\TrabalhoIHC.deps.json
+C:\Users\alban\Desktop\TrabalhoIHC\bin\Debug\net10.0\TrabalhoIHC.runtimeconfig.json
+C:\Users\alban\Desktop\TrabalhoIHC\bin\Debug\net10.0\TrabalhoIHC.dll
+C:\Users\alban\Desktop\TrabalhoIHC\bin\Debug\net10.0\TrabalhoIHC.pdb
+C:\Users\alban\Desktop\TrabalhoIHC\obj\Debug\net10.0\TrabalhoIHC.dll
+C:\Users\alban\Desktop\TrabalhoIHC\obj\Debug\net10.0\refint\TrabalhoIHC.dll
+C:\Users\alban\Desktop\TrabalhoIHC\obj\Debug\net10.0\TrabalhoIHC.pdb
+C:\Users\alban\Desktop\TrabalhoIHC\obj\Debug\net10.0\TrabalhoIHC.genruntimeconfig.cache
+C:\Users\alban\Desktop\TrabalhoIHC\obj\Debug\net10.0\ref\TrabalhoIHC.dll
